@@ -1,3 +1,5 @@
+## CoinFusion
+
 ## 🌐 Opis projekta
 
 Ovaj projekat predstavlja modernu, responzivnu web stranicu izrađenu korištenjem HTML5, CSS3 i JavaScript-a (ES6).
