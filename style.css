@@ -1,0 +1,952 @@
+:root {
+    --bijela: #FFFFFF;
+    --crna: #000000;
+    --ljubicasta: #5846FB;
+    --siva: #8A8A8A;
+    --crna2: #1F2123;
+    --crna3: #313131;
+    --roza: #FF83D5;
+    --bijela2: #F0F0F0;
+    --ljubicasta2: #523FFF;
+    --zuta: #FFC200;
+    --crna4: #1E1F21;
+    --svijetloplava: #00B4FF;
+    --plava: #1668E8;
+    --siva2: #BBBBBB;
+    --zelena: #03a10e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+body {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    gap: 300px;
+    padding: 0px 50px;
+}
+
+.hero {
+    background-color: var(--crna);
+    border-radius: 0 0 72px 72px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-hero {
+    /* max-width: 1200px; */
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+    padding: 40px 100px 100px 100px;
+    justify-content: center;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo span {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 46px;
+    color: var(--ljubicasta);
+}
+
+.menu {
+    display: flex;
+    padding: 28px 110px;
+    background-color: var(--bijela);
+    border-radius: 100px;
+    gap: 50px;
+}
+
+.menu a {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+    color: var(--crna);
+    transition: color 0.5s ease-in;
+}
+
+.menu a:hover {
+    color: var(--ljubicasta);
+    font-weight: 600;
+}
+
+.navbar .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.navbar .hamburger span {
+    width: 25px;
+    height: 3px;
+    background: var(--bijela2);
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    gap: 124px;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content .hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 41px;
+}
+
+.hero-content .hero-text h1 {
+    font-size: 136px;
+    font-weight: 500;
+    line-height: 146px;
+    color: var(--bijela);
+    letter-spacing: -2px;
+    align-items: center;
+    max-width: 1000px;
+}
+
+.hero-content .hero-text p {
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 36px;
+    color: var(--bijela);
+    max-width: 421px;
+}
+
+.hero-content .hero-text a {
+    background-color: var(--ljubicasta);
+    color: var(--bijela);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    padding: 24px 58px;
+    border-radius: 100px;
+    transition: background-color 0.5s ease-in;
+}
+
+.hero-content .hero-text a:hover {
+    background-color: #DDA0DD;
+}
+
+.hero-news {
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    align-items: start;
+}
+
+.hero-news-top {
+    display: flex;
+    text-align: start;
+}
+
+.hero-news-top span {
+    font-size: 30px;
+    font-weight: 500;
+    color: var(--bijela);
+    line-height: 46px;
+}
+
+.hero-news-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 21px;
+    align-items: center;
+}
+
+.hero-news-bottom-tab {
+    display: flex;
+    gap: 15px;
+    padding: 40px 35px;
+    background-color: var(--crna2);
+    border-radius: 100px;
+    transition: all 0.5s ease;
+}
+
+.hero-news-bottom-tab:hover {
+    scale: 1.03;
+    background-color: var(--crna3);
+    cursor: pointer;
+}
+
+.hero-news-bottom-tab img {
+    height: 50px;
+    width: 50px;
+}
+
+
+.hero-news-bottom-tab p {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--bijela);
+    max-width: 185px;
+}
+
+.stacking {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 200px;
+    align-items: center;
+    justify-content: center;
+}
+
+.stacking .left-side {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+    align-items: start;
+}
+
+.left-side .left-side-text {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+}
+
+.left-side .left-side-text h2 {
+    font-size: 100px;
+    font-weight: 500;
+    line-height: 110px;
+    letter-spacing: -2px;
+    color: var(--crna);
+    max-width: 560px
+}
+
+.left-side .left-side-text p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 36px;
+    color: var(--crna);
+    max-width: 643px;
+}
+
+.left-side a {
+    display: flex;
+    width: fit-content;
+    color: var(--bijela);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    padding: 18px 30px;
+    background-color: var(--ljubicasta);
+    border-radius: 100px;
+    transition: background-color 0.5s ease-in;
+}
+
+.left-side a:hover {
+    background-color: #DDA0DD;
+}
+
+.right-side {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.right-side .right-side-top {
+    display: flex;
+    gap: 22px;
+}
+
+.right-side .right-side-top span {
+    font-size: 72px;
+    font-weight: 400;
+    line-height: 86px;
+    padding: 37px 65px;
+    border-radius: 100px;
+    background-color: var(--bijela2);
+    color: var(--crna);
+    transition: color 0.5s ease-out;
+}
+
+.right-side .right-side-top span:hover {
+    color: var(--zelena);
+    cursor: pointer;
+}
+
+.right-side .right-side-middle {
+    display: flex;
+    padding: 37px 50px;
+    border-radius: 100px;
+    background-color: var(--ljubicasta);
+    align-items: center;
+    justify-content: space-between;
+    gap: 86px;
+}
+
+.right-side .right-side-middle span {
+    color: var(--bijela);
+    font-size: 72px;
+    font-weight: 400;
+    line-height: 86px;
+    transition: color 0.5s ease-in-out;
+}
+
+.right-side .right-side-middle span:hover {
+    color: var(--zuta);
+    cursor: pointer;
+}
+
+.right-side .right-side-middle p {
+    color: var(--bijela);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+.right-side .right-side-bottom {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: end;
+}
+
+.right-side .right-side-bottom img {
+    max-width: 160px;
+    max-height: 160px;
+}
+
+.right-side .right-side-bottom p {
+    display: flex;
+    width: fit-content;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 36px;
+    padding: 44px 50px;
+    border-radius: 100px;
+    background-color: var(--bijela2);
+    color: var(--crna);
+    max-width: 382px;
+    transition: color 0.5s ease-in;
+}
+
+.right-side .right-side-bottom p:hover {
+    color: var(--zelena);
+    cursor: pointer;
+}
+
+.bitcoin {
+    display: flex;
+    flex-direction: column;
+    gap: 62px;
+    justify-content: center;
+    align-items: center;
+    padding: 0px 30px;
+}
+
+.bitcoin .bitcoin-top h2 {
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 110px;
+    letter-spacing: -2px;
+    color: var(--crna);
+    max-width: 850px;
+    text-align: center;
+}
+
+.bitcoin .bitcoin-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 27px;
+    align-items: center;
+    justify-content: center;
+}
+
+.bitcoin-bottom .bitcoin-bottom-tab {
+    display: flex;
+    flex-direction: column;
+    padding: 60px 80px 60px 40px;
+    gap: 220px;
+    background-color: var(--bijela2);
+    border-radius: 40px;
+    transition:  background-color 0.5s ease;
+}
+
+.bitcoin-bottom .bitcoin-bottom-tab:hover {
+    background-color: #cecccc;
+}
+
+
+.bitcoin-bottom-tab img {
+    max-width: 80px;
+    max-height: 80px;
+}
+
+.bitcoin-bottom-tab .bitcoin-bottom-tab-text {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.bitcoin-bottom-tab-text h3 {
+    font-size: 72px;
+    line-height: 80px;
+    font-weight: 400;
+    color: var(--crna);
+    max-width: 285px;
+}
+
+.bitcoin-bottom-tab-text p {
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 400;
+    color: var(--crna);
+    max-width: 423px;
+}
+
+.bitcoin-bottom-tab-text a {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--ljubicasta);
+    line-height: 18px;
+}
+
+.bitcoin .bitcoin-end a {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 30px;
+    color: var(--crna);
+    text-decoration: underline;
+}
+
+.build {
+    display: flex;
+    flex-direction: column;
+    gap: 130px;
+    background-color: var(--crna);
+    border-radius: 72px;
+    width: 100%;
+    padding: 150px 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.build .buld-top {
+    display: flex;
+    gap: 285px;
+    align-items: center;
+} 
+
+.buld-top .buld-top-left-top {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: start;
+}
+
+.buld-top .buld-top-left-top .one {
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--ljubicasta);
+    line-height: 36px;
+}
+
+.buld-top .buld-top-left-top h2 {
+    font-size: 100px;
+    font-weight: 500;
+    line-height: 110px;
+    letter-spacing: -2px;
+    color: var(--bijela);
+    max-width: 675px;
+}
+
+.buld-top .buld-top-left-top p {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 36px;
+    color: var(--bijela);
+    max-width: 677px;
+}
+
+.buld-top .buld-top-left-top a {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    color: var(--bijela);
+    border-radius: 100px;
+    background-color: var(--ljubicasta);
+    padding: 18px 26px;
+    transition: background-color 0.5s ease;
+}
+
+.buld-top .buld-top-left-top a:hover {
+    background-color: #DDA0DD;
+}
+
+.buld-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+
+.buld-bottom .buld-bottom-top span {
+    display: inline-block;
+    font-size: 100px;
+    font-weight: 500;
+    line-height: 110px;
+    letter-spacing: -2px;
+    max-width: 500px;
+    color: var(--bijela);
+}
+
+.buld-bottom .bitcoin-bottom-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 21px;
+    align-items: center;
+}
+
+.buld-bottom .bitcoin-bottom-bottom .hero-news-bottom-tab {
+    align-items: center;
+    gap: 30px;
+}
+
+.buld-bottom .bitcoin-bottom-bottom .hero-news-bottom-tab p {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 36px;
+    max-width: 220px;
+}
+
+.buld-bottom .bitcoin-bottom-bottom .hero-news-bottom-tab img {
+    max-height: 76px;
+}
+
+.series {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 165px;
+    align-items: center;
+    justify-content: center;
+}
+
+.series-left {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.series-left p {
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 52px;
+    color: var(--crna);
+    max-width: 928px;
+}
+
+.series-left a {
+    display: flex;
+    width: fit-content;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 24px;
+    background-color: var(--ljubicasta);
+    padding: 18px 25px;
+    border-radius: 100px;
+    color: var(--bijela);
+    transition: background-color 0.5s ease-in-out;
+}
+
+.series-left a:hover {
+    background-color: #DDA0DD;
+}
+
+.series-right {
+    display: flex;
+    gap: 22px;
+    align-items: end;
+}
+
+.series-right img {
+     max-width: 100%;
+    height: auto;
+}
+
+.footer {
+    display: flex;
+    flex-direction: column;
+    gap: 220px;
+    width: 100%;
+    background-color: var(--crna);
+    border-radius: 72px 72px 0px 0px;
+    padding: 220px 115px 75px 115px;
+}
+
+.footer-top {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    align-items: start;
+    align-items: center;
+}
+
+.footer-top h2 {
+    font-size: 136px;
+    font-weight: 500;
+    line-height: 146px;
+    letter-spacing: -4px;
+    color: var(--bijela);
+}
+
+.footer-top-tab {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.footer-top-tab a {
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 32px;
+    color: var(--bijela);
+    padding: 24px 50px;
+    border: 1px solid var(--siva);
+    border-radius: 100px;
+    transition: all 0.5s ease;
+}
+
+.footer-top-tab a:hover {
+    background-color: var(--crna2);
+    color: var(--zuta);
+    cursor: pointer;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom span {
+    color: var(--ljubicasta);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 46px;
+}
+
+.footer-bottom p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    color: var(--bijela);
+}
+
+@media (max-width: 1224px) {
+    
+    .menu {
+        overflow: hidden;
+        max-height: 0;
+        padding: 0;
+        flex-direction: column;
+        background-color: var(--bijela);
+        position: absolute;
+        top: 0px;
+        right: 0;
+        width: 100%;
+        border-radius: 0px 0px 10px 10px;
+        text-align: center;
+        align-items: start;
+        padding: 0px 20px;
+        transition: max-height 0.5s ease;
+
+    }
+
+    .menu.active {
+        max-height: 400px;
+        display: flex;
+        justify-content: space-between;
+        align-items: start;
+        padding: 50px 0px 20px 20px;
+    }
+
+    .navbar .hamburger {
+        display: flex;
+        z-index: 100;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(7px, 6px);
+        background-color: var(--crna);
+    }
+
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+      transform: rotate(-45deg) translate(5px, -5px);
+      background-color: var(--crna);
+    }
+
+}
+
+@media (max-width:1025px) {
+    
+    .stacking {
+        justify-content: center;
+    }
+
+    .right-side .right-side-top span {
+        font-size: 50px;
+        padding: 30px 60px;
+    }
+
+    .right-side .right-side-middle {
+        padding: 30px 60px;
+    }
+
+    .right-side .right-side-middle span {
+        font-size: 50px;
+    }
+
+    .right-side .right-side-bottom p {
+        padding: 30px 60px;
+        font-size: 30px;
+    }
+
+    .build .buld-top {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .series {
+        padding: 0px 70px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: start;
+        gap: 50px;
+    }
+}
+
+@media (max-width:700px) {
+    .container {
+        padding: 0px 30px;
+        gap: 150px;
+    }
+
+    .hero {
+        border-radius: 0px 0px 42px 42px;
+    }
+
+    .hero-hero {
+        padding: 40px 30px 50px 30px;
+    }
+    .hero-content .hero-text{
+        align-items: start;
+    }
+
+    .hero-content .hero-text h1 {
+        font-size: 80px;
+        line-height: 80px;
+        text-align: start;
+    }
+
+    .hero-content .hero-text p {
+        text-align: start;
+    }
+
+    .hero-content .hero-text a {
+        font-size: 15px;
+        padding: 18px 30px;
+    }
+
+    .hero-news-bottom {
+        justify-content: center;
+    }
+
+    .hero-news {
+        align-items: center;
+    }
+
+    .stacking {
+        padding: 0px 30px;
+    }
+
+    .right-side {
+        display: none;
+    }
+
+    .left-side .left-side-text h2 {
+        font-size: 70px;
+        line-height: 80px;
+
+    }
+
+    .bitcoin .bitcoin-top h2 {
+        font-size: 50px;
+        text-align: center;
+    }
+
+    .bitcoin-bottom .bitcoin-bottom-tab {
+        padding: 40px 60px 40px 60px;
+    }
+
+    .bitcoin-bottom-tab-text h3 {
+        font-size: 50px;
+        line-height: 70px;
+    }
+
+    .build {
+        padding: 100px 50px;
+    }
+
+    .buld-top .buld-top-left-top h2 {
+        font-size: 70px;
+        line-height: 80px;
+    }
+
+    .buld-bottom .buld-bottom-top span {
+        font-size: 70px;
+        line-height: 80px;
+    }
+
+    .buld-bottom .bitcoin-bottom-bottom {
+        justify-content: center;
+    }
+
+    .series {
+        gap: 100px;
+    }
+
+    .series-right {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .footer {
+        padding: 200px 25px 60px 25px;
+    }
+
+    .footer-top h2 {
+        font-size: 70px;
+        line-height: 80px;
+    }
+
+    .footer-top-tab a {
+        font-size: 20px;
+        padding: 18px 30px;
+    }
+
+    .footer-bottom p {
+        font-size: 15px;
+    }
+}
+
+@media (max-width:430px) {
+    .container {
+        padding: 0px;
+    }
+
+    .hero-content .hero-text h1 {
+        font-size: 70px;
+    }
+
+    .left-side .left-side-text h2 {
+        font-size: 50px;
+        line-height: 60px;
+    }
+
+    .bitcoin .bitcoin-top h2 {
+        font-size: 40px;
+        line-height: 60px;
+        text-align: start;
+    }
+
+    .bitcoin-bottom .bitcoin-bottom-tab {
+        padding: 20px 30px;
+        border-radius: 20px;
+    }
+
+    .bitcoin-bottom-tab img {
+        max-width: 50px;
+        max-height: 50px;
+    }
+
+    .bitcoin-bottom-tab-text h3 {
+        font-size: 35px;
+        line-height: 50px;
+    }
+
+    .bitcoin-bottom-tab-text p {
+        font-size: 18px;
+    }
+
+    .build {
+        border-radius: 50px;
+    }
+
+    .buld-top .buld-top-left-top .one {
+        font-size: 24px;
+    }
+
+    .buld-top .buld-top-left-top h2 {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .buld-top .buld-top-left-top p {
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .buld-bottom .buld-bottom-top span {
+        font-size: 50px;
+        line-height: 50px;
+    }
+
+    .buld-bottom .bitcoin-bottom-bottom .hero-news-bottom-tab {
+        border-radius:70px;
+        pad: 30px 25px;
+    }
+
+    .buld-bottom .bitcoin-bottom-bottom .hero-news-bottom-tab img {
+        max-height: 40px;
+    }
+
+    .buld-bottom .bitcoin-bottom-bottom .hero-news-bottom-tab p {
+        font-size: 20px;
+    }
+
+    .series-left p {
+        font-size: 28px;
+        line-height: 40px;
+    }
+
+    .footer-top {
+        justify-content: center;
+    }
+
+}
